@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memoria Activa - 50 años de Memoria, Verdad y Justicia</title>
+
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-memoria sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Memoria Activa</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#linea-tiempo">Línea de tiempo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tarjeta">Tarjeta</a></li>
+          <li class="nav-item"><a class="nav-link" href="#adhesion">Sumate</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section id="inicio" class="hero-memoria text-white text-center py-5">
+    <div class="container py-4">
+      <h1 class="display-5 fw-bold mb-3">50 años. Memoria, Verdad y Justicia.</h1>
+      <p class="lead mx-auto mb-4" style="max-width: 600px;">
+        Un espacio para no olvidar, para conocer y para seguir construyendo memoria colectiva.
+      </p>
+      <div class="d-inline-block px-4 py-3 rounded contador-box">
+        <p id="contador-texto" class="fs-5 fw-semibold mb-0">Calculando...</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="linea-tiempo" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5 titulo-seccion">Línea de tiempo</h2>
+      <div class="row g-3">
+        <div class="col-12">
+          <div class="d-flex align-items-center gap-4 bg-white rounded shadow-sm p-3 hito-card">
+            <span class="fw-bold fs-4 hito-anio">1976</span>
+            <p class="mb-0">Comienza la última dictadura cívico-militar en Argentina.</p>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="d-flex align-items-center gap-4 bg-white rounded shadow-sm p-3 hito-card">
+            <span class="fw-bold fs-4 hito-anio">1977</span>
+            <p class="mb-0">Las Madres de Plaza de Mayo comienzan a marchar en busca de sus hijos e hijas desaparecidos.</p>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="d-flex align-items-center gap-4 bg-white rounded shadow-sm p-3 hito-card">
+            <span class="fw-bold fs-4 hito-anio">1983</span>
+            <p class="mb-0">Se recupera la democracia en Argentina.</p>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="d-flex align-items-center gap-4 bg-white rounded shadow-sm p-3 hito-card">
+            <span class="fw-bold fs-4 hito-anio">1985</span>
+            <p class="mb-0">Juicio a las Juntas Militares, un hito histórico en la búsqueda de justicia.</p>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="d-flex align-items-center gap-4 bg-white rounded shadow-sm p-3 hito-card">
+            <span class="fw-bold fs-4 hito-anio">2003</span>
+            <p class="mb-0">Se declaran nulas las leyes de impunidad, reabriendo la posibilidad de juzgar los crímenes de lesa humanidad.</p>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="d-flex align-items-center gap-4 bg-white rounded shadow-sm p-3 hito-card">
+            <span class="fw-bold fs-4 hito-anio">2026</span>
+            <p class="mb-0">Se cumplen 50 años del golpe: la memoria sigue activa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonios" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4 titulo-seccion">Archivo de testimonios</h2>
+      <div class="row justify-content-center mb-4">
+        <div class="col-md-8">
+          <input type="text" id="buscador" class="form-control form-control-lg" placeholder="Buscar por nombre o palabra clave...">
+        </div>
+      </div>
+      <div id="lista-testimonios" class="row g-3"></div>
+    </div>
+  </section>
+
+  <section id="tarjeta" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4 titulo-seccion">Generador de tarjeta conmemorativa</h2>
+      <div class="row justify-content-center mb-4">
+        <div class="col-md-5">
+          <div class="d-flex flex-column gap-3">
+            <input type="text" id="input-nombre" class="form-control" placeholder="Tu nombre (opcional)">
+            <input type="text" id="input-mensaje" class="form-control" placeholder="Escribí tu mensaje de memoria">
+            <button id="btn-generar-tarjeta" class="btn btn-memoria">Generar tarjeta</button>
+          </div>
+        </div>
+      </div>
+      <div id="tarjeta-resultado" class="d-flex justify-content-center"></div>
+    </div>
+  </section>
+
+  <section id="adhesion" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4 titulo-seccion">Sumate a la iniciativa</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form id="form-adhesion" class="bg-white rounded shadow-sm p-4" novalidate>
+            <div class="mb-3">
+              <label for="nombre" class="form-label fw-semibold">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" class="form-control">
+              <div class="invalid-feedback d-block" id="error-nombre"></div>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label fw-semibold">Correo electrónico</label>
+              <input type="email" id="email" name="email" class="form-control">
+              <div class="invalid-feedback d-block" id="error-email"></div>
+            </div>
+            <div class="mb-3">
+              <label for="mensaje" class="form-label fw-semibold">Mensaje (opcional)</label>
+              <textarea id="mensaje" name="mensaje" class="form-control" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-memoria-verde w-100">Enviar adhesión</button>
+            <p id="form-status" class="text-center fw-semibold mt-3 mb-0"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-memoria text-white text-center py-4">
+    <p class="fs-4 fw-bold mb-1 letter-spacing">Nunca Más</p>
+    <p class="small mb-0 text-white-50">Lenguajes Informáticos 1 · UNAHUR 2026 · Programando con Memoria</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

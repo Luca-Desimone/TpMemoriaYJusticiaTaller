@@ -1,0 +1,137 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f5f5f7;
+}
+
+.navbar-memoria {
+  background-color: #0d1b3e !important;
+}
+
+.navbar-memoria .nav-link {
+  color: #ffffff;
+}
+
+.navbar-memoria .nav-link:hover {
+  color: #f4a300;
+}
+
+.hero-memoria {
+  background: linear-gradient(135deg, #0d1b3e, #4a7fc9);
+}
+
+.contador-box {
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.titulo-seccion {
+  color: #0d1b3e;
+}
+
+.hito-card {
+  border-left: 5px solid #d1495b;
+}
+
+.hito-anio {
+  color: #d1495b;
+  min-width: 70px;
+}
+
+.testimonio-card {
+  border-left: 5px solid #2e7d5b;
+  height: 100%;
+}
+
+.testimonio-card h3 {
+  color: #2e7d5b;
+  font-size: 1.05rem;
+}
+
+.testimonio-anio {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.btn-memoria {
+  background-color: #0d1b3e;
+  color: white;
+  border: none;
+}
+
+.btn-memoria:hover {
+  background-color: #4a7fc9;
+  color: white;
+}
+
+.btn-memoria-verde {
+  background-color: #2e7d5b;
+  color: white;
+  border: none;
+}
+
+.btn-memoria-verde:hover {
+  background-color: #245f46;
+  color: white;
+}
+
+.tarjeta-generada {
+  width: 380px;
+  padding: 30px 24px;
+  background: linear-gradient(135deg, #0d1b3e, #26406e);
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid #f4a300;
+}
+
+.tarjeta-generada .tarjeta-titulo {
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  color: #f4a300;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+.tarjeta-generada .tarjeta-mensaje {
+  font-size: 1.15rem;
+  font-style: italic;
+  margin-bottom: 18px;
+}
+
+.tarjeta-generada .tarjeta-nombre {
+  font-size: 0.95rem;
+  color: #e0e6f5;
+}
+
+.tarjeta-generada .tarjeta-fecha {
+  font-size: 0.8rem;
+  color: #a9b6d6;
+  margin-top: 10px;
+}
+
+.form-status.exito {
+  color: #2e7d5b;
+}
+
+.form-status.error {
+  color: #d1495b;
+}
+
+#error-nombre,
+#error-email {
+  color: #d1495b;
+  font-size: 0.82rem;
+  min-height: 16px;
+}
+
+.invalido {
+  border-color: #d1495b !important;
+}
+
+.footer-memoria {
+  background-color: #0d1b3e;
+}
+
+.letter-spacing {
+  letter-spacing: 2px;
+}
